@@ -1,0 +1,60 @@
+[2026-10-14 10:56:38] Return URL: Session not completed yet. Finalizing order now for Ref: PH-1791970663-2830
+--------------------------------------------------------
+[2026-10-14 10:56:38] Finalizing Order for Ref: PH-1791970663-2830
+{
+    "payment_id": "PH-RET-1791975398",
+    "method": "PayHere Online"
+}
+--------------------------------------------------------
+[2026-10-14 10:56:38] SUCCESS: Order ORD-20019 (ID: 225) created successfully.
+--------------------------------------------------------
+[2026-10-14 10:57:29] Return URL: Session not completed yet. Finalizing order now for Ref: PH-1791970622-8914
+--------------------------------------------------------
+[2026-10-14 10:57:29] Finalizing Order for Ref: PH-1791970622-8914
+{
+    "payment_id": "PH-RET-1791975449",
+    "method": "PayHere Online"
+}
+--------------------------------------------------------
+[2026-10-14 10:57:29] SUCCESS: Order ORD-20020 (ID: 226) created successfully.
+--------------------------------------------------------
+[2026-10-14 11:06:58] Return URL: Session not completed yet. Finalizing order now for Ref: PH-1791975768-7648
+--------------------------------------------------------
+[2026-10-14 11:06:58] Finalizing Order for Ref: PH-1791975768-7648
+{
+    "payment_id": "PH-RET-1791976018",
+    "method": "PayHere Online"
+}
+--------------------------------------------------------
+[2026-10-14 11:06:58] SUCCESS: Order ORD-20021 (ID: 227) created successfully.
+--------------------------------------------------------
+[2026-10-14 11:12:23] Return URL: Session not completed yet. Finalizing order now for Ref: PH-1791976221-4436
+--------------------------------------------------------
+[2026-10-14 11:12:23] Finalizing Order for Ref: PH-1791976221-4436
+{
+    "payment_id": "PH-RET-1791976343",
+    "method": "PayHere Online"
+}
+--------------------------------------------------------
+[2026-10-14 11:12:23] SUCCESS: Order ORD-20022 (ID: 228) created successfully.
+--------------------------------------------------------
+[2026-10-14 11:24:07] Return URL: Session not completed yet. Finalizing order now for Ref: PH-1791976654-8467
+--------------------------------------------------------
+[2026-10-14 11:24:07] Finalizing Order for Ref: PH-1791976654-8467
+{
+    "payment_id": "PH-RET-1791977047",
+    "method": "PayHere Online"
+}
+--------------------------------------------------------
+[2026-10-14 11:24:07] SUCCESS: Order ORD-20023 (ID: 229) created successfully.
+--------------------------------------------------------
+[2026-10-14 11:33:15] Return URL: Session not completed yet. Finalizing order now for Ref: PH-1791977516-5131
+--------------------------------------------------------
+[2026-10-14 11:33:15] Finalizing Order for Ref: PH-1791977516-5131
+{
+    "payment_id": "PH-RET-1791977595",
+    "method": "PayHere Online"
+}
+--------------------------------------------------------
+[2026-10-14 11:33:15] SUCCESS: Order ORD-20024 (ID: 230) created successfully.
+--------------------------------------------------------
